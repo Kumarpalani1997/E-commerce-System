@@ -1,0 +1,1 @@
+const products=[{name:"Laptop",price:50000},{name:"Phone",price:20000},{name:"Headset",price:2000}]; window.onload=function(){let output=""; products.forEach(p=>output+=`<p>${p.name} - Rs.${p.price}</p>`); document.getElementById("products").innerHTML=output;}
